@@ -1,0 +1,401 @@
+export const portfolioData = {
+  personal: {
+    brandName: 'Mohanasundar S',
+    fullName: 'Mohanasundar S',
+    shortHandle: 'MS.',
+    title: 'UI/UX Designer · Data Analyst · Technical Trainer',
+    tagline: 'Designing meaningful experiences. Turning data into insights.',
+    altStatement:
+      'I transform ideas into intuitive digital experiences and data into meaningful decisions.',
+    location: 'Chennai, Tamil Nadu, India',
+    timezone: 'Chennai · IST',
+    phone: '+91 63836 34491',
+    phoneHref: 'tel:+916383634491',
+    email: 'mohanasundars909@gmail.com',
+    emailHref: 'mailto:mohanasundars909@gmail.com',
+    availability: 'Open to work',
+    portrait: '/assets/mohanasundar-portrait.jpg',
+    languages: [
+      { name: 'Tamil', level: 'Native' },
+      { name: 'English', level: 'Professional' },
+    ],
+  },
+
+  hero: {
+    tag: 'MOHANASUNDAR S · UI/UX · DATA · TRAINING — CHENNAI, IN',
+    lineOne: 'DESIGN',
+    lineTwo: '& DATA.',
+    description:
+      "I'm Mohanasundar S — I make complex products feel obvious, turn raw datasets into decision-ready insights, and mentor 1,000+ learners across India.",
+    currently: 'UI/UX Designer & Technical Trainer, VEI Technologies',
+  },
+
+  about: {
+    label: '02 // ABOUT',
+    headingPrefix: 'Designer at',
+    headingOutline: 'VEI Tech.',
+    paragraphs: [
+      "I'm Mohanasundar S, a UI/UX Designer, Data Analytics Professional, and Technical Trainer based in Chennai, Tamil Nadu, India.",
+      'I enjoy understanding user problems, crafting intuitive digital experiences, and using Python and Power BI to guide informed decisions. Alongside product work, I have delivered hands-on technical training to 1,000+ students across Tamil Nadu, Pondicherry, and Andhra Pradesh.',
+    ],
+    stats: [
+      { value: '1+', label: 'YEARS EXPERIENCE' },
+      { value: '10+', label: 'PROJECTS SHIPPED' },
+      { value: '1,000+', label: 'STUDENTS MENTORED' },
+    ],
+    secondaryStats: {
+      clients: '5+ Clients',
+      cgpa: '8.9 / 10 CGPA',
+      reach: 'TN · Pondicherry · AP',
+    },
+  },
+
+  services: [
+    {
+      number: '01',
+      title: 'UI/UX Design',
+      description:
+        'Intuitive, accessible, and visually engaging digital products focused on user needs and business goals.',
+      deliverables: [
+        'UI Design',
+        'UX Research',
+        'Wireframing',
+        'Prototyping',
+        'Design Systems',
+        'Responsive Design',
+        'Interaction Design',
+        'Usability Testing',
+      ],
+    },
+    {
+      number: '02',
+      title: 'Data Analytics',
+      description:
+        'Transforming raw data into meaningful insights through data cleaning, analysis, visualization, and interactive dashboards.',
+      deliverables: [
+        'Data Cleaning',
+        'Exploratory Data Analysis',
+        'Dashboard Development',
+        'Data Visualization',
+        'KPI Analysis',
+        'Excel Reporting',
+        'Power BI',
+        'Python Analytics',
+      ],
+    },
+    {
+      number: '03',
+      title: 'Technical Training',
+      description:
+        'Helping students and aspiring professionals build practical technical fluency through hands-on learning and real-world projects.',
+      deliverables: [
+        'UI/UX Training',
+        'Data Analytics Training',
+        'Excel Training',
+        'Power BI Training',
+        'Python Fundamentals',
+        'Project Mentoring',
+        'Technical Workshops',
+      ],
+    },
+  ],
+
+  process: [
+    { step: '01', title: 'Discover', description: 'Understand the problem, users, business requirements, and goals.' },
+    { step: '02', title: 'Research', description: 'Conduct user research, competitor analysis, and uncover expectations.' },
+    { step: '03', title: 'Define', description: 'Craft personas, user journeys, information architecture, and strategy.' },
+    { step: '04', title: 'Design', description: 'Develop wireframes, UI screens, prototypes, and design systems.' },
+    { step: '05', title: 'Analyze', description: 'Work with data, identify patterns, visualize trends, and evaluate insights.' },
+    { step: '06', title: 'Improve', description: 'Run usability testing, gather feedback, and continuously refine.' },
+  ],
+
+  techStack: [
+    { name: 'Figma', role: 'Interface & Systems', note: 'Component libraries, auto-layout prototypes, and responsive UI specs.' },
+    { name: 'Power BI', role: 'Visual Analytics', note: 'Interactive KPI dashboards, DAX modeling, and executive reporting.' },
+    { name: 'Python & Pandas', role: 'Data Workflows', note: 'Cleaning, exploratory analysis, statistical trends, and automation.' },
+    { name: 'SQL & Excel', role: 'Structured Analysis', note: 'Querying, pivot modeling, XLOOKUP matching, and operational audits.' },
+    { name: 'Adobe XD & Miro', role: 'Wireframes & Flows', note: 'Information architecture, user journeys, and collaborative workshops.' },
+    { name: 'Flutter & Firebase', role: 'App Prototyping', note: 'Cross-platform mobile UI builds paired with real-time Firestore state.' },
+  ],
+
+  experience: [
+    {
+      index: '01',
+      company: 'VEI Technologies',
+      position: 'UI/UX Designer & Technical Trainer',
+      location: 'Chennai',
+      duration: 'January 2025 – Present',
+      isCurrent: true,
+      responsibilities: [
+        'Designed intuitive web and mobile interfaces using Figma.',
+        'Maintained consistent design systems, layouts, typography, and visual components.',
+        'Conducted UX research, user interviews, and usability testing.',
+        'Delivered practical UI/UX Design and Data Analytics workshops.',
+        'Trained learners in prototyping and responsive design.',
+        'Analyzed data and developed interactive Power BI dashboards.',
+        'Applied a data-informed approach to design decisions.',
+      ],
+    },
+    {
+      index: '02',
+      company: 'Airtory Interactive',
+      position: 'Design Intern',
+      location: 'Bangalore',
+      duration: 'September 2024 – December 2024',
+      isCurrent: false,
+      responsibilities: [
+        'Created 20+ high-fidelity wireframes and interactive prototypes using Figma and Adobe XD.',
+        'Streamlined design-to-development handoff time by 25%.',
+        'Collaborated with an 8-member cross-functional team.',
+        'Delivered 15+ production-ready advertising interfaces.',
+        'Designed affiliate marketing creatives, carousel posts, and collections.',
+      ],
+    },
+    {
+      index: '03',
+      company: 'Teckzy Research',
+      position: 'Flutter Developer',
+      location: 'Contract | Remote',
+      duration: 'Apr 2024 – Jun 2024',
+      isCurrent: false,
+      responsibilities: [
+        'Built cross-platform mobile applications using Flutter and Firebase.',
+        'Implemented state management with Provider and BLoC.',
+        'Integrated REST APIs and optimized mobile app performance.',
+      ],
+    },
+    {
+      index: '04',
+      company: 'Redmind Technologies',
+      position: 'UI/UX Design Intern',
+      location: 'Namakkal, Tamil Nadu',
+      duration: 'December 2023 – April 2024',
+      isCurrent: false,
+      responsibilities: [
+        'Completed a four-month UI/UX Design internship.',
+        'Worked on interface design and prototyping.',
+        'Developed practical experience with user-centered design workflows.',
+      ],
+    },
+  ],
+
+  education: {
+    label: 'Education',
+    degree: 'B.Tech – Artificial Intelligence & Data Science',
+    institution: 'Muthayammal Engineering College, Namakkal',
+    duration: '2020 – 2024',
+    achievementLabel: 'Academic Achievement',
+    cgpa: '8.9 / 10',
+  },
+
+  achievements: [
+    {
+      title: 'UI/UX Design Internship – Redmind Technologies (4 Months)',
+      category: 'Industry Experience',
+    },
+    {
+      title: 'Digital Marketing Course Certification – Coursera',
+      category: 'Certification',
+    },
+    {
+      title:
+        'Trained and mentored 1,000+ students in UI/UX Design and Data Analytics across Tamil Nadu, Pondicherry, and Andhra Pradesh',
+      category: 'Technical Training',
+    },
+    {
+      title: 'Developed interactive Power BI dashboards',
+      category: 'Data Analytics',
+    },
+    {
+      title: 'Applied UX research and usability testing to improve digital experiences',
+      category: 'UX Craft',
+    },
+  ],
+
+  projects: [
+    {
+      number: '01',
+      id: 'loan-analysis',
+      filterGroup: 'data',
+      category: 'DATA ANALYTICS',
+      title: 'Loan Analysis',
+      description:
+        'A comprehensive loan analytics project focused on borrower demographics, loan characteristics, credit risk, and default patterns using Python, Excel, and Power BI.',
+      tools: ['Python', 'Pandas', 'NumPy', 'Matplotlib', 'Seaborn', 'Excel', 'Power BI', 'Jupyter Notebook'],
+      highlightsLabel: 'Project Highlights',
+      highlights: [
+        'Borrower demographic analysis',
+        'Income and employment analysis',
+        'Debt-to-income ratio analysis',
+        'Loan amount and interest rate analysis',
+        'Credit risk and charge-off analysis',
+        'Interactive Power BI dashboard',
+        'Excel PivotTables and dashboard development',
+        'VLOOKUP and XLOOKUP data matching',
+      ],
+      link: 'https://github.com/moha0808/Loan-analysis',
+      buttonLabel: 'View GitHub Project',
+      image: '/assets/projects/loan-analysis.jpg',
+    },
+    {
+      number: '02',
+      id: 'carewise',
+      filterGroup: 'design',
+      category: 'UI/UX DESIGN',
+      title: 'CareWise',
+      subtitle: 'Healthcare Appointment App',
+      description:
+        'A patient-first healthcare application designed to simplify doctor discovery, appointment booking, medical records, prescriptions, and online consultations.',
+      tools: ['Figma', 'Figma AI', 'Dribbble', 'Canva', 'Behance'],
+      highlightsLabel: 'Key Features',
+      highlights: [
+        'Doctor discovery & consultation fees',
+        'Appointment booking & management',
+        'Digital medical records & lab reports',
+        'Digital prescriptions',
+        'Video consultation',
+        'Family profiles & privacy settings',
+      ],
+      link: null,
+      linkPendingNote: 'Figma prototype link will be added once published.',
+      buttonLabel: 'Case Study',
+      image: '/assets/projects/carewise.jpg',
+    },
+    {
+      number: '03',
+      id: 'e-stationery',
+      filterGroup: 'mobile',
+      category: 'MOBILE APP DESIGN',
+      title: 'E-Stationery',
+      subtitle: 'Online Ordering Application',
+      description:
+        'An online Xerox and stationery ordering application designed to simplify stationery purchases, order management, and real-time order tracking.',
+      tools: ['Figma', 'Flutter', 'Firebase Firestore'],
+      highlightsLabel: 'Project Highlights',
+      highlights: [
+        'User-friendly ordering interface',
+        'Product browsing & print queue',
+        'Order placement workflows',
+        'Real-time order tracking',
+        'Firebase Firestore integration',
+        'Administrative management',
+      ],
+      link: null,
+      linkPendingNote: 'Live link & case study gallery coming soon.',
+      buttonLabel: 'Case Study',
+      image: '/assets/projects/e-stationery.jpg',
+    },
+    {
+      number: '04',
+      id: 'newagenxt-agency-platform',
+      filterGroup: 'design',
+      category: 'SAAS WEB DESIGN',
+      title: 'NEWAGENXT',
+      subtitle: 'Agency Platform',
+      description:
+        'Next-generation digital agency platform and SaaS product website design with modern layout hierarchy and dynamic aesthetics.',
+      tools: ['Figma', 'Design Systems', 'SaaS Web UI', 'Responsive Design'],
+      highlightsLabel: 'Design Highlights',
+      highlights: [
+        'Modern agency layout hierarchy',
+        'SaaS product showcase architecture',
+        'Dynamic editorial visual aesthetics',
+        'Reusable Figma component system',
+      ],
+      link: 'https://www.figma.com/design/J1xzLxpQj3rxf69M2UlBEt/NEWAGENXT?m=auto&t=FXYE2eevppR7hkIU-1',
+      buttonLabel: 'View Figma Design',
+      image: '/assets/projects/newagenxt.jpg',
+    },
+    {
+      number: '05',
+      id: 'ecoloop-sustainability-marketplace',
+      filterGroup: 'design',
+      category: 'MARKETPLACE DESIGN',
+      title: 'EcoLoop',
+      subtitle: 'Sustainability Marketplace',
+      description:
+        'A sustainability-focused marketplace experience crafted in Figma to connect eco-conscious buyers and sellers through clean product discovery, impact transparency, and circular commerce flows.',
+      tools: ['Figma', 'Marketplace UX', 'Design Systems', 'Prototyping'],
+      highlightsLabel: 'Design Highlights',
+      highlights: [
+        'Eco-conscious marketplace discovery',
+        'Circular product listing architecture',
+        'Sustainability impact indicators',
+        'Reusable Figma component library',
+      ],
+      link: 'https://www.figma.com/design/5Kqib3UraKhsutCUksfA1y/EcoLoop-%E2%80%93-Sustainability-Marketplace?node-id=0-1&t=ygHsJvvDQ41F2Wi2-1',
+      buttonLabel: 'View Figma Design',
+      image: '/assets/projects/ecoloop.jpg',
+    },
+    {
+      number: '06',
+      id: 'stockflow-enterprise-inventory',
+      filterGroup: 'design',
+      category: 'ENTERPRISE SAAS DESIGN',
+      title: 'StockFlow',
+      subtitle: 'Enterprise Inventory Management',
+      description:
+        'An enterprise inventory management SaaS interface designed in Figma for clear stock visibility, warehouse tracking, supplier coordination, and operational decision-making.',
+      tools: ['Figma', 'Enterprise SaaS', 'Dashboard UI', 'Design Systems'],
+      highlightsLabel: 'Design Highlights',
+      highlights: [
+        'Enterprise inventory overview dashboard',
+        'SKU & warehouse tracking hierarchy',
+        'Low-stock alert & reorder workflows',
+        'Scalable SaaS design system tokens',
+      ],
+      link: 'https://www.figma.com/design/cQE7dJaTgPrpr9MH0IQy9r/StockFlow-%E2%80%93-Enterprise-Inventory-Management?node-id=0-1&t=y3Svpc5wONQOmYKr-1',
+      buttonLabel: 'View Figma Design',
+      image: '/assets/projects/stockflow.jpg',
+    },
+  ],
+
+  socials: [
+    {
+      name: 'LinkedIn',
+      url: 'https://www.linkedin.com/in/mohanasundar-s-81b960220/',
+      handle: '/in/mohanasundar-s',
+    },
+    {
+      name: 'Behance',
+      url: 'https://www.behance.net/20ad033mohansu',
+      handle: '@20ad033mohansu',
+    },
+    {
+      name: 'GitHub',
+      url: 'https://github.com/moha0808',
+      handle: '@moha0808',
+    },
+  ],
+
+  navigation: [
+    {
+      index: 0,
+      number: '01',
+      label: 'HOME',
+      subtitle: 'Interfaces, Data & Teaching',
+      previewImage: '/assets/projects/newagenxt.jpg',
+    },
+    {
+      index: 1,
+      number: '02',
+      label: 'ABOUT',
+      subtitle: 'Mohanasundar S · VEI Technologies',
+      previewImage: '/assets/mohanasundar-portrait.jpg',
+    },
+    {
+      index: 2,
+      number: '03',
+      label: 'WORK',
+      subtitle: 'Selected Case Studies & Analytics',
+      previewImage: '/assets/projects/loan-analysis.jpg',
+    },
+    {
+      index: 3,
+      number: '04',
+      label: 'CONTACT',
+      subtitle: "Let's Build Something Meaningful",
+      previewImage: '/assets/projects/stockflow.jpg',
+    },
+  ],
+};

@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-obsidian: #080808;
+    --accent-orange: #FF4D00;
+    --ease-cinematic: cubic-bezier(0.23, 1, 0.32, 1);
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #080808;
+    color: #ffffff;
+    overflow: hidden;
+    font-family: 'Satoshi', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    body,
+    body * {
+      cursor: none !important;
+    }
+  }
+}
+
+.font-display {
+  font-family: 'Cabinet Grotesk', 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+.font-sans {
+  font-family: 'Satoshi', 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Cinematic outline text treatments */
+.text-outline-white {
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.92);
+}
+
+.text-outline-interactive {
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.92);
+  transition:
+    color 0.55s cubic-bezier(0.23, 1, 0.32, 1),
+    -webkit-text-stroke-color 0.55s cubic-bezier(0.23, 1, 0.32, 1),
+    transform 0.55s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.text-outline-interactive:hover,
+.group:hover .text-outline-interactive {
+  color: #FF4D00;
+  -webkit-text-stroke-color: #FF4D00;
+}
+
+/* 5-step infinite filmic grain animation */
+@keyframes grainSteps {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  20% {
+    transform: translate3d(-2.5%, -1.5%, 0);
+  }
+  40% {
+    transform: translate3d(2%, -2%, 0);
+  }
+  60% {
+    transform: translate3d(-1.5%, 2.5%, 0);
+  }
+  80% {
+    transform: translate3d(2.5%, 1.5%, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.film-grain-overlay {
+  position: fixed;
+  inset: -6%;
+  width: 112%;
+  height: 112%;
+  pointer-events: none;
+  z-index: 90;
+  opacity: 0.05;
+  animation: grainSteps 0.65s steps(5, end) infinite;
+}
+
+/* Slow float animation for mesh blobs (translateY: 30px over 15s) */
+@keyframes meshFloat {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, 30px, 0);
+  }
+}
+
+.animate-mesh-float-1 {
+  animation: meshFloat 15s ease-in-out infinite;
+}
+
+.animate-mesh-float-2 {
+  animation: meshFloat 15s ease-in-out -5s infinite;
+}
+
+.animate-mesh-float-3 {
+  animation: meshFloat 15s ease-in-out -10s infinite;
+}
+
+/* Loader glowing orb pulse (scale 1 to 1.5) */
+@keyframes loaderOrbPulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.5);
+  }
+}
+
+.animate-loader-orb {
+  animation: loaderOrbPulse 2.4s cubic-bezier(0.23, 1, 0.32, 1) infinite;
+}
+
+/* Transition utility */
+.ease-cinematic {
+  transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+/* Hidden scrollbars inside work modal/grid if needed on compact screens */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
